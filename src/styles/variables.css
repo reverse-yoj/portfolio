@@ -1,0 +1,32 @@
+/* src/styles/variables.css */
+:root {
+  /* Color palette - premium indigo teal gradient */
+  --color-primary: hsl(260, 80%, 45%); /* Indigo */
+  --color-primary-light: hsl(260, 80%, 55%);
+  --color-primary-dark: hsl(260, 80%, 35%);
+  --color-accent: hsl(170, 70%, 45%); /* Teal */
+  --color-bg-light: hsl(0, 0%, 98%);
+  --color-bg-dark: hsl(210, 10%, 10%);
+  --color-surface: hsla(0, 0%, 100%, 0.8); /* glass surface */
+  --color-text-light: hsl(0, 0%, 10%);
+  --color-text-dark: hsl(0, 0%, 90%);
+  /* Spacing */
+  --spacing-xs: 0.4rem;
+  --spacing-sm: 0.8rem;
+  --spacing-md: 1.6rem;
+  --spacing-lg: 2.4rem;
+  --spacing-xl: 3.2rem;
+  /* Border radius */
+  --radius-sm: 0.4rem;
+  --radius-md: 0.8rem;
+  --radius-lg: 1.2rem;
+}
+
+[data-theme="dark"] {
+  --color-bg: var(--color-bg-dark);
+  --color-text: var(--color-text-dark);
+}
+[data-theme="light"] {
+  --color-bg: var(--color-bg-light);
+  --color-text: var(--color-text-light);
+}
